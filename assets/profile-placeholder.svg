@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" role="img" aria-label="Placeholder portrait">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#171c26"/>
+      <stop offset="100%" stop-color="#0e1218"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="360" fill="url(#bg)"/>
+  <circle cx="180" cy="150" r="62" fill="none" stroke="#4fd1c5" stroke-width="2.5" opacity="0.85"/>
+  <path d="M70 300c8-58 56-96 110-96s102 38 110 96" fill="none" stroke="#4fd1c5" stroke-width="2.5" opacity="0.85"/>
+  <text x="180" y="335" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="14" fill="#64708a" letter-spacing="0.3">Replace with your photo</text>
+</svg>
